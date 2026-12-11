@@ -36,9 +36,9 @@ rtsp://10.11.43.21/PLTV/88888912/224/3221226635/404077257.smil
 rtsp://10.11.43.21/PLTV/88888912/224/3221226654/394801661.smil
 #EXTINF:-1 tvg-name="CCTV5+" group-title="央视频道",CCTV-5+高清
 rtsp://10.11.43.21/PLTV/88888912/224/3221226077/10000100000000060000000000662662_0.smil
-#EXTINF:-1 tvg-name="CCTV4中文国际欧洲" group-title="央视频道",CCTV4欧洲
+#EXTINF:-1 tvg-name="CCTV4欧洲" group-title="央视频道",CCTV4欧洲
 rtsp://10.11.43.21/PLTV/88888912/224/3221226638/394108021.smil
-#EXTINF:-1 tvg-name="CCTV4美洲" group-title="央视频道",CCTV4中文国际美洲
+#EXTINF:-1 tvg-name="CCTV4美洲" group-title="央视频道",CCTV4美洲
 rtsp://10.11.43.21/PLTV/88888912/224/3221226642/394108651.smil
 
 #4K频道
